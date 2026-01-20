@@ -10,7 +10,7 @@ public class User {
 	private String password;
 	private String phone;
 	private int userstatus;
-	
+	Private int userMobileNumber;
 	
 	public int getId() {
 		return id;
